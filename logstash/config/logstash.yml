@@ -1,0 +1,13 @@
+# http.host: "0.0.0.0"
+# Other configuration options can be added here, such as:
+# path.data: /usr/share/logstash/data
+# xpack.monitoring.enabled: true
+# xpack.monitoring.elasticsearch.hosts: ["http://elasticsearch:9200"]
+# xpack.monitoring.elasticsearch.username: "logstash_system"
+# xpack.monitoring.elasticsearch.password: "${LOGSTASH_INTERNAL_PASSWORD}"
+
+# path.config: "d/Course/JAVA/code/elk/logstash/pipeline/java_service_logs.conf"
+
+pipeline.id: service_logs
+pipeline.workers: 1
+pipeline.batch.size: 1
