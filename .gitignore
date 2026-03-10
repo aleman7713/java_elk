@@ -1,3 +1,2 @@
-esdata/*
-docker-compose_absolute.yaml
-cmd.txt
+./docker-compose_absolute.yaml
+./cmd.txt

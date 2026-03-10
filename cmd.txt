@@ -1,0 +1,36 @@
+docker-compose up             - всЄ запустить (в интерактивном режиме)
+docker-compose up -d          - всЄ запустить (в фоновом режиме)
+docker-compose up -d app1     - запустить только один контейнер (в фоновом режиме)
+docker-compose down           - всЄ остановить
+docker-compose down app2	  - остановить только один контейнер
+
+docker-compose build   		  - только создаЄт прописанные в файле образы
+docker-compose build --no-cache  - при создании образов не используетс€ кеш слоЄв	
+docker-compose up --build     - запуск с принудительной сборкой образов 
+								(иначе образы собираютс€ только если их ещЄ нет)
+docker-compose up --no-build  - запуск без шага сборки
+
+# elasticsearch
+http://localhost:9200
+http://localhost:9200/_aliases   - отображение всех индексов, которые есть в elasticsearch
+http://localhost:9200/{им€ индекса}     - http://localhost:9200/.kibana_ingest  - отоюражение данных
+
+«апуск ELK через файл docker-compose.yaml € настроил.
+«апускаютс€ все контейнеры без ошибок.
+Ќо почему-то € не вижу в списке индексов (http://localhost:9200/_aliases) мой индекс,
+который € настраивал в файле logstash.conf :
+
+output {
+	elasticsearch {
+		hosts => ["http://elasticsearch:9200"]
+		index => "test-app-%{+YYYY.MM.dd}"
+	}
+
+	stdout {
+		codec => rubydebug
+	}
+}
+
+ѕрошу помочь.
+
+P.S.  огда это исправлю, подключу ELK к приложению spring-boot

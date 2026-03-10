@@ -1,0 +1,74 @@
+services:
+  elasticsearch:
+    image: docker.elastic.co/elasticsearch/elasticsearch:8.12.0
+    container_name: elasticsearch
+    environment:
+      - discovery.type=single-node
+      - xpack.security.enabled=false
+      - xpack.security.enrollment.enabled=false
+    ports:
+      - "9200:9200"
+    volumes:
+      - esdata:/usr/share/elasticsearch/data
+      # - /d/Course/JAVA/code/elk/esdata:/usr/share/elasticsearch/data
+    networks:
+      - elk
+
+  kibana:
+    image: docker.elastic.co/kibana/kibana:8.12.0
+    container_name: kibana
+    ports:
+      - "5601:5601"
+    environment:
+      - ELASTICSEARCH_HOSTS=http://elasticsearch:9200
+    depends_on:
+      - elasticsearch
+    networks:
+      - elk
+
+  logstash:
+    image: docker.elastic.co/logstash/logstash:8.12.0
+    container_name: logstash
+    volumes:
+      # Mount the primary logstash configuration file
+      - /d/Course/JAVA/code/elk/logstash/config/logstash.yml:/usr/share/logstash/config/logstash.yml:ro
+      # Mount the directory containing pipeline configuration files
+      - /d/Course/JAVA/code/elk/logstash/pipeline:/usr/share/logstash/pipeline:ro
+
+    ports:
+      - "5044:5044" # для Beats
+      - "5000:5000/tcp" # для TCP input
+      - "5000:5000/udp"
+    environment:
+    - "LS_JAVA_OPTS=-Xms512m -Xmx512m"
+    depends_on:
+      - elasticsearch
+    networks:
+      - elk
+
+  filebeat:
+    image: docker.elastic.co/beats/filebeat:8.12.0
+    container_name: filebeat
+    user: root
+    entrypoint: "filebeat -e -strict.perms=false"     # для Windows отключаем строгую проверку прав доступа, чтобы не возникала ошибка: Exiting: error loading config file: config file ("filebeat.yml") can only be writable by the owner but the permissions are "-rwxrwxrwx" (to fix the permissions use: 'chmod go-w /usr/share/filebeat/filebeat.yml')
+    volumes:
+      - /d/Course/JAVA/code/elk/filebeat/filebeat.yml:/usr/share/filebeat/filebeat.yml:ro
+      - /d/Course/JAVA/code/elk/filebeat/logs:/var/log/myapp:ro
+      # - ./filebeat/logs:/var/log/myapp:ro
+    depends_on:
+      - logstash
+    networks:
+      - elk
+
+volumes:
+  esdata:
+    driver: local
+    driver_opts:
+      type: none
+      o: bind
+      # Specify the absolute path on your host machine
+      device: /d/Course/JAVA/code/elk/esdata
+
+networks:
+  elk:
+    driver: bridge
