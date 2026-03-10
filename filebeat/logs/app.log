@@ -1,0 +1,82 @@
+2026-03-10 19:39:50.187 [main] INFO  r.a.java_26_elk.Java26ElkApplication - Starting Java26ElkApplication using Java 24.0.1 with PID 34856 (D:\Course\JAVA\code\java_26_elk\target\classes started by alema in D:\Course\JAVA\code\java_26_elk)
+2026-03-10 19:39:50.189 [main] INFO  r.a.java_26_elk.Java26ElkApplication - The following 1 profile is active: "prod"
+2026-03-10 19:39:51.022 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-03-10 19:39:51.031 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-03-10 19:39:51.032 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-03-10 19:39:51.032 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.52]
+2026-03-10 19:39:51.073 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-03-10 19:39:51.074 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 824 ms
+2026-03-10 19:39:51.386 [main] INFO  o.s.w.s.a.s.AnnotationActionEndpointMapping - Supporting [WS-Addressing August 2004, WS-Addressing 1.0]
+2026-03-10 19:39:51.407 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-03-10 19:39:51.437 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-03-10 19:39:51.444 [main] INFO  r.a.java_26_elk.Java26ElkApplication - Started Java26ElkApplication in 1.755 seconds (process running for 2.104)
+2026-03-10 19:39:51.445 [main] INFO  r.a.java_26_elk.Java26ElkApplication - After Start
+2026-03-10 19:45:54.392 [http-nio-8080-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-10 19:45:54.392 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-03-10 19:45:54.392 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 0 ms
+2026-03-10 19:45:54.498 [http-nio-8080-exec-1] INFO  r.a.java_26_elk.Java26ElkApplication - log.info: Вызов - getRoot
+2026-03-10 20:47:30.175 [http-nio-8080-exec-2] INFO  r.a.java_26_elk.Java26ElkApplication - log.info: Вызов - getRoot
+2026-03-10 20:50:22.688 [SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-03-10 20:50:22.695 [tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-03-10 20:50:43.414 [main] INFO  r.a.java_26_elk.Java26ElkApplication - Starting Java26ElkApplication using Java 24.0.1 with PID 13908 (D:\Course\JAVA\code\java_26_elk\target\classes started by alema in D:\Course\JAVA\code\java_26_elk)
+2026-03-10 20:50:43.417 [main] INFO  r.a.java_26_elk.Java26ElkApplication - The following 1 profile is active: "prod"
+2026-03-10 20:50:44.314 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-03-10 20:50:44.334 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-03-10 20:50:44.336 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-03-10 20:50:44.337 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.52]
+2026-03-10 20:50:44.414 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-03-10 20:50:44.415 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 948 ms
+2026-03-10 20:50:44.823 [main] INFO  o.s.w.s.a.s.AnnotationActionEndpointMapping - Supporting [WS-Addressing August 2004, WS-Addressing 1.0]
+2026-03-10 20:50:44.857 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-03-10 20:50:44.889 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-03-10 20:50:44.901 [main] INFO  r.a.java_26_elk.Java26ElkApplication - Started Java26ElkApplication in 2.234 seconds (process running for 2.626)
+2026-03-10 20:50:44.906 [main] INFO  r.a.java_26_elk.Java26ElkApplication - After Start
+2026-03-10 20:51:22.045 [http-nio-8080-exec-2] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-10 20:51:22.045 [http-nio-8080-exec-2] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-03-10 20:51:22.049 [http-nio-8080-exec-2] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 0 ms
+2026-03-10 20:51:22.127 [http-nio-8080-exec-2] INFO  r.a.java_26_elk.Java26ElkApplication - log.info: Вызов - getRoot
+2026-03-10 20:52:22.670 [SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-03-10 20:52:22.684 [tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-03-10 20:59:06.779 [main] INFO  r.a.java_26_elk.Java26ElkApplication - Starting Java26ElkApplication using Java 24.0.1 with PID 11656 (D:\Course\JAVA\code\java_26_elk\target\classes started by alema in D:\Course\JAVA\code\java_26_elk)
+2026-03-10 20:59:06.780 [main] INFO  r.a.java_26_elk.Java26ElkApplication - The following 1 profile is active: "prod"
+2026-03-10 20:59:07.625 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-03-10 20:59:07.636 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-03-10 20:59:07.637 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-03-10 20:59:07.637 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.52]
+2026-03-10 20:59:07.674 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-03-10 20:59:07.675 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 845 ms
+2026-03-10 20:59:08.009 [main] INFO  o.s.w.s.a.s.AnnotationActionEndpointMapping - Supporting [WS-Addressing August 2004, WS-Addressing 1.0]
+2026-03-10 20:59:08.042 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-03-10 20:59:08.071 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-03-10 20:59:08.080 [main] INFO  r.a.java_26_elk.Java26ElkApplication - Started Java26ElkApplication in 1.768 seconds (process running for 7.646)
+2026-03-10 20:59:08.087 [main] INFO  r.a.java_26_elk.Java26ElkApplication - After Start
+2026-03-10 20:59:19.943 [http-nio-8080-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-10 20:59:19.943 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-03-10 20:59:19.943 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 0 ms
+2026-03-10 20:59:20.037 [http-nio-8080-exec-1] INFO  r.a.java_26_elk.Java26ElkApplication - log.info: Вызов - getRoot
+2026-03-10 21:01:30.204 [SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-03-10 21:01:30.220 [tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-03-10 21:04:55.641 [main] INFO  r.a.java_26_elk.Java26ElkApplication - Starting Java26ElkApplication using Java 24.0.1 with PID 33544 (D:\Course\JAVA\code\java_26_elk\target\classes started by alema in D:\Course\JAVA\code\java_26_elk)
+2026-03-10 21:04:55.643 [main] INFO  r.a.java_26_elk.Java26ElkApplication - The following 1 profile is active: "prod"
+2026-03-10 21:04:56.620 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-03-10 21:04:56.632 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-03-10 21:04:56.633 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-03-10 21:04:56.634 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.52]
+2026-03-10 21:04:56.673 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-03-10 21:04:56.673 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 971 ms
+2026-03-10 21:04:57.025 [main] INFO  o.s.w.s.a.s.AnnotationActionEndpointMapping - Supporting [WS-Addressing August 2004, WS-Addressing 1.0]
+2026-03-10 21:04:57.048 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-03-10 21:04:57.078 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-03-10 21:04:57.088 [main] INFO  r.a.java_26_elk.Java26ElkApplication - Started Java26ElkApplication in 1.971 seconds (process running for 2.368)
+2026-03-10 21:04:57.091 [main] INFO  r.a.java_26_elk.Java26ElkApplication - After Start
+2026-03-10 21:05:03.819 [http-nio-8080-exec-5] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-10 21:05:03.819 [http-nio-8080-exec-5] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-03-10 21:05:03.826 [http-nio-8080-exec-5] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 7 ms
+2026-03-10 21:05:03.905 [http-nio-8080-exec-5] INFO  r.a.java_26_elk.Java26ElkApplication - log.info: Вызов - getRoot
+2026-03-10 21:05:53.678 [http-nio-8080-exec-9] INFO  r.a.java_26_elk.Java26ElkApplication - log.info: Вызов - getRoot
+2026-03-10 21:05:54.383 [http-nio-8080-exec-2] INFO  r.a.java_26_elk.Java26ElkApplication - log.info: Вызов - getRoot
+2026-03-10 21:05:54.581 [http-nio-8080-exec-3] INFO  r.a.java_26_elk.Java26ElkApplication - log.info: Вызов - getRoot
+2026-03-10 21:05:54.750 [http-nio-8080-exec-4] INFO  r.a.java_26_elk.Java26ElkApplication - log.info: Вызов - getRoot
+2026-03-10 21:05:54.927 [http-nio-8080-exec-6] INFO  r.a.java_26_elk.Java26ElkApplication - log.info: Вызов - getRoot
+2026-03-10 21:20:00.808 [SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-03-10 21:20:00.812 [tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete

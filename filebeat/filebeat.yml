@@ -1,12 +1,27 @@
+# Отправка в Logstash
 filebeat.inputs:
-- type: container
-  paths:
-    - ./filebeat/logs/*.log
-  processors:
-    - add_docker_metadata: ~
+  - type: filestream
+    id: springboot-logs
+    enabled: true
+    paths:
+      - /logs/*.log         # Путь к логам в контейнере
 
 output.logstash:
   hosts: ["logstash:5044"]
 
-setup.kibana:
-  host: "http://kibana:5601"
+
+# Отправка напрямую в Elasticsearch
+# filebeat.inputs:
+#   - type: filestream
+#     id: springboot-logs
+#     enabled: true
+#     paths:
+#       - /logs/*.log
+
+# output.elasticsearch:
+#   hosts: ["http://elasticsearch:9200"]
+# Кастомное имя индекса
+#   index: "test_app_%{+yyyy.MM.dd}"
+
+#setup.kibana:
+#  host: "http://kibana:5601"
